@@ -1,0 +1,21 @@
+[1130/211934.927:ERROR:directory_reader_win.cc(43)] FindFirstFile: 지정된 경로를 찾을 수 없습니다. (0x3)
+[1130/212811.177:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/212811.179:ERROR:exception_snapshot_win.cc(99)] thread ID 109960 not found in process
+[1130/212811.331:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/212811.331:ERROR:exception_snapshot_win.cc(99)] thread ID 109972 not found in process
+[1130/212834.325:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/212834.336:ERROR:exception_snapshot_win.cc(99)] thread ID 103028 not found in process
+[1130/212834.447:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/212834.447:ERROR:exception_snapshot_win.cc(99)] thread ID 109464 not found in process
+[1130/213412.634:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/213412.636:ERROR:exception_snapshot_win.cc(99)] thread ID 111132 not found in process
+[1130/213412.768:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/213412.768:ERROR:exception_snapshot_win.cc(99)] thread ID 111144 not found in process
+[1130/213413.929:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/213413.930:ERROR:exception_snapshot_win.cc(99)] thread ID 111216 not found in process
+[1130/213414.097:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/213414.097:ERROR:exception_snapshot_win.cc(99)] thread ID 111228 not found in process
+[1130/213449.117:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/213449.119:ERROR:exception_snapshot_win.cc(99)] thread ID 111060 not found in process
+[1130/213449.242:ERROR:process_reader_win.cc(123)] NtOpenThread: {액세스 거부} 프로세스가 개체에 액세스를 요구했지만 액세스 권한이 없습니다. (0xc0000022)
+[1130/213449.242:ERROR:exception_snapshot_win.cc(99)] thread ID 111020 not found in process
